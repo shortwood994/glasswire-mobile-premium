@@ -62,3 +62,4 @@ Run the graph untouched for a full week first. Turn on per-app data alerts only 
 Glasswire Mobile Premium is a product of GlassWire. Android and Windows are trademarks of their respective owners. Traffic figures and alert behaviour depend on the device, network and version in use.
 
 <!-- m:fa75e92a67 -->
+
